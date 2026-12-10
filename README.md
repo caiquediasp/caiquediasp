@@ -3,7 +3,7 @@
 
 ---
 
-Desenvolvo sistemas em **Java 21+ e Spring Boot**, com foco em microsserviços orientados a eventos, segurança (JWT, OAuth2) e resiliência (Resilience4j, Redis). Cuido também da observabilidade, dos testes de integração com Testcontainers e do deploy com Docker e GitHub Actions.
+Desenvolvo sistemas em **Java 25 e Spring Boot 4**, de monólitos modulares (Spring Modulith + ArchUnit) a microsserviços orientados a eventos com RabbitMQ. Trabalho com segurança (OAuth2/OIDC, JWT, Spring Security e Session), resiliência (Resilience4j, Redis) e migração de sistemas legados Java EE para stacks modernas. Cuido também da observabilidade (Prometheus, Grafana, Loki), dos testes de integração com Testcontainers e do deploy com Docker, GitHub Actions e blue-green.
 
 **Backend**
 <p>
@@ -17,10 +17,10 @@ Desenvolvo sistemas em **Java 21+ e Spring Boot**, com foco em microsserviços o
 
 **Infra & observabilidade**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,terraform,prometheus" />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,terraform,prometheus,grafana" />
 </p>
 
-**Frontend & mobile**
+**Frontend**
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs" />
 </p>
