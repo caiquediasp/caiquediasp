@@ -4,12 +4,13 @@ Desenvolvedor Full-Stack. Trabalho principalmente com **Java e Spring Boot**, co
 
 ### Experiência profissional
 
-Desenvolvo os sistemas de um conselho profissional, do backend à produção: os serviços online usados todos os dias
-por profissionais e empresas, o sistema interno do atendimento e os microsserviços que os integram.
+Atuo no desenvolvimento dos sistemas de um conselho profissional: o portal de serviços online, acessado
+diariamente por profissionais e empresas, o sistema interno de atendimento e os microsserviços que conectam
+essas aplicações.
 
-Participo de todo o ciclo: modelagem, APIs, integrações com sistemas externos como pagamentos e Gov.br, deploy e
-monitoramento em produção. Isso inclui microsserviços, pipelines de testes e deploy, observabilidade, cache e
-mensageria.
+Acompanho cada entrega da modelagem à produção, passando pelas APIs, pelas integrações com serviços externos,
+como pagamentos e Gov.br, e pelo deploy e monitoramento. No dia a dia, isso envolve microsserviços, pipelines de
+testes e deploy, observabilidade, cache e mensageria.
 
 ### Stack
 
