@@ -1,29 +1,32 @@
 <h3 align="center">👋 Olá, eu sou o Caique</h3>
-<p align="center"><sub>Desenvolvedor backend · Java & Spring Boot · APIs seguras, resilientes e orientadas a eventos</sub></p>
+<p align="center"><sub>Desenvolvedor backend · Java & Spring Boot · microsserviços, mensageria e APIs resilientes</sub></p>
 
 ---
 
-![languages](https://img.shields.io/static/v1?label=&message=linguagens:&color=111&style=flat-square)
-![java](https://img.shields.io/static/v1?logo=openjdk&label=&message=java&color=36465D&logoColor=AAA&style=flat-square)
-![typescript](https://img.shields.io/static/v1?logo=typescript&label=&message=typescript&color=36465D&logoColor=AAA&style=flat-square)
-&nbsp;&nbsp;&nbsp;
-![tools](https://img.shields.io/static/v1?label=&message=ferramentas:&color=111&style=flat-square)
-![spring](https://img.shields.io/static/v1?logo=springboot&label=&message=spring%20boot&color=36465D&logoColor=AAA&style=flat-square)
-![kafka](https://img.shields.io/static/v1?logo=apachekafka&label=&message=kafka&color=36465D&logoColor=AAA&style=flat-square)
-![rabbitmq](https://img.shields.io/static/v1?logo=rabbitmq&label=&message=rabbitmq&color=36465D&logoColor=AAA&style=flat-square)
-![postgresql](https://img.shields.io/static/v1?logo=postgresql&label=&message=postgresql&color=36465D&logoColor=AAA&style=flat-square)
-![mongodb](https://img.shields.io/static/v1?logo=mongodb&label=&message=mongodb&color=36465D&logoColor=AAA&style=flat-square)
-![angular](https://img.shields.io/static/v1?logo=angular&label=&message=angular&color=36465D&logoColor=AAA&style=flat-square)
+Desenvolvo sistemas em **Java 21+ e Spring Boot**, com foco em microsserviços orientados a eventos, segurança (JWT, OAuth2) e resiliência (Resilience4j, Redis). Cuido também da observabilidade, dos testes de integração com Testcontainers e do deploy com Docker e GitHub Actions.
+
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
+</p>
+
+**Dados & mensageria**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq" />
+</p>
+
+**Infra & observabilidade**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,terraform,prometheus" />
+</p>
+
+**Frontend & mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs" />
+</p>
 
 ---
 
 ### 📌 Em destaque
 
-<a href="https://github.com/caiquediasp/spring-boot-resilient-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caiquediasp&repo=spring-boot-resilient-api&theme=transparent&hide_border=true" />
-</a>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=caiquediasp&show_icons=true&hide_border=true&hide=issues,contribs&theme=transparent" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiquediasp&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
-</p>
+**[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e Spring Boot 4, autenticação JWT com rotação de refresh token e detecção de reuso, rate limiting com Redis, Resilience4j, processamento assíncrono com RabbitMQ, migrations com Flyway, métricas com Prometheus e testes com Testcontainers.
