@@ -1,15 +1,11 @@
 ## Olá, eu sou o Caique
 
-Desenvolvedor backend. Trabalho principalmente com **Java e Spring Boot**, construindo APIs, microsserviços e a
-migração de sistemas legados para stacks modernas.
+Desenvolvedor backend. Trabalho principalmente com **Java e Spring Boot**, construindo APIs e microsserviços.
 
 ### O que faço hoje
 
-- Reescrevo um monólito Java EE / JSF em um sistema novo com **Java 25, Spring Boot 4 e Spring Modulith**, com as
-  regras de arquitetura verificadas no build por **ArchUnit**.
-- Mantenho microsserviços integrados por **RabbitMQ**: pagamentos, notificações, relatórios e agendamentos.
-- Cuido do caminho até a produção: **Docker**, **GitHub Actions**, deploy blue-green e observabilidade com
-  **Prometheus, Grafana e Loki**.
+Desenvolvo os sistemas de um conselho profissional, do backend à produção: os serviços online usados todos os dias
+por profissionais e empresas, o sistema interno do atendimento e os microsserviços que os integram.
 
 ### Stack
 
