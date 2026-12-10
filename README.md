@@ -1,6 +1,6 @@
-## Olá, eu sou o Caique
+## Caique Silva Dias
 
-Desenvolvedor backend. Trabalho principalmente com **Java e Spring Boot**, construindo APIs e microsserviços.
+Desenvolvedor Full-Stack. Trabalho principalmente com **Java e Spring Boot**, construindo APIs e microsserviços.
 
 ### Experiência profissional
 
