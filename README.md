@@ -1,32 +1,26 @@
-<h3 align="center">👋 Olá, eu sou o Caique</h3>
-<p align="center"><sub>Desenvolvedor backend · Java & Spring Boot · microsserviços, mensageria e APIs resilientes</sub></p>
+## Olá, eu sou o Caique
 
----
+Desenvolvedor backend. Trabalho principalmente com **Java e Spring Boot**, construindo APIs, microsserviços e a
+migração de sistemas legados para stacks modernas.
 
-Desenvolvo sistemas em **Java 25 e Spring Boot 4**, de monólitos modulares (Spring Modulith + ArchUnit) a microsserviços orientados a eventos com RabbitMQ. Trabalho com segurança (OAuth2/OIDC, JWT, Spring Security e Session), resiliência (Resilience4j, Redis) e migração de sistemas legados Java EE para stacks modernas. Cuido também da observabilidade (Prometheus, Grafana, Loki), dos testes de integração com Testcontainers e do deploy com Docker, GitHub Actions e blue-green.
+### O que faço hoje
 
-**Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
-</p>
+- Reescrevo um monólito Java EE / JSF em um sistema novo com **Java 25, Spring Boot 4 e Spring Modulith**, com as
+  regras de arquitetura verificadas no build por **ArchUnit**.
+- Mantenho microsserviços integrados por **RabbitMQ**: pagamentos, notificações, relatórios e agendamentos.
+- Cuido do caminho até a produção: **Docker**, **GitHub Actions**, deploy blue-green e observabilidade com
+  **Prometheus, Grafana e Loki**.
 
-**Dados & mensageria**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq" />
-</p>
+### Stack
 
-**Infra & observabilidade**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,terraform,prometheus,grafana" />
-</p>
+- **Backend:** Java, Spring Boot, Spring Security, Spring Data JPA, Maven
+- **Dados e mensageria:** PostgreSQL, Flyway, Redis, RabbitMQ
+- **Testes:** JUnit 5, AssertJ, Testcontainers, ArchUnit
+- **Infra:** Docker, GitHub Actions, Nginx, Linux, Prometheus, Grafana, Loki
+- **Frontend:** TypeScript, React, Next.js
 
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs" />
-</p>
+### Em destaque
 
----
-
-### 📌 Em destaque
-
-**[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e Spring Boot 4, autenticação JWT com rotação de refresh token e detecção de reuso, rate limiting, Redis, Resilience4j, processamento assíncrono com RabbitMQ, migrations com Flyway, métricas com Prometheus e testes com Testcontainers.
+- **[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e
+  Spring Boot 4. Autenticação JWT com rotação de refresh token e detecção de reuso, rate limiting, Resilience4j,
+  processamento assíncrono com RabbitMQ, Flyway, métricas no Prometheus e testes com Testcontainers.
