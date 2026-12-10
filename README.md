@@ -7,6 +7,10 @@ Desenvolvedor backend. Trabalho principalmente com **Java e Spring Boot**, const
 Desenvolvo os sistemas de um conselho profissional, do backend à produção: os serviços online usados todos os dias
 por profissionais e empresas, o sistema interno do atendimento e os microsserviços que os integram.
 
+Participo de todo o ciclo: modelagem, APIs, integrações com sistemas externos como pagamentos e Gov.br, deploy e
+monitoramento em produção. São centenas de entregas nos últimos meses e alguns serviços rodando de forma
+independente, cada um com seu próprio pipeline e observabilidade.
+
 ### Stack
 
 - **Backend:** Java, Spring Boot, Spring Security, Spring Data JPA, Maven
