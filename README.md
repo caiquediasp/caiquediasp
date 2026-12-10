@@ -29,4 +29,4 @@ Desenvolvo sistemas em **Java 21+ e Spring Boot**, com foco em microsserviços o
 
 ### 📌 Em destaque
 
-**[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e Spring Boot 4, autenticação JWT com rotação de refresh token e detecção de reuso, rate limiting com Redis, Resilience4j, processamento assíncrono com RabbitMQ, migrations com Flyway, métricas com Prometheus e testes com Testcontainers.
+**[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e Spring Boot 4, autenticação JWT com rotação de refresh token e detecção de reuso, rate limiting, Redis, Resilience4j, processamento assíncrono com RabbitMQ, migrations com Flyway, métricas com Prometheus e testes com Testcontainers.
