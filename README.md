@@ -1,23 +1,29 @@
-# Olá, eu sou o Caique 👋
+<h3 align="center">👋 Olá, eu sou o Caique</h3>
+<p align="center"><sub>Desenvolvedor backend · Java & Spring Boot · APIs seguras, resilientes e orientadas a eventos</sub></p>
 
-Desenvolvedor backend focado em **Java** e **Spring Boot**, construindo APIs seguras, resilientes e orientadas a eventos.
+---
 
-### 🛠️ Stack
+![languages](https://img.shields.io/static/v1?label=&message=linguagens:&color=111&style=flat-square)
+![java](https://img.shields.io/static/v1?logo=openjdk&label=&message=java&color=36465D&logoColor=AAA&style=flat-square)
+![typescript](https://img.shields.io/static/v1?logo=typescript&label=&message=typescript&color=36465D&logoColor=AAA&style=flat-square)
+&nbsp;&nbsp;&nbsp;
+![tools](https://img.shields.io/static/v1?label=&message=ferramentas:&color=111&style=flat-square)
+![spring](https://img.shields.io/static/v1?logo=springboot&label=&message=spring%20boot&color=36465D&logoColor=AAA&style=flat-square)
+![kafka](https://img.shields.io/static/v1?logo=apachekafka&label=&message=kafka&color=36465D&logoColor=AAA&style=flat-square)
+![rabbitmq](https://img.shields.io/static/v1?logo=rabbitmq&label=&message=rabbitmq&color=36465D&logoColor=AAA&style=flat-square)
+![postgresql](https://img.shields.io/static/v1?logo=postgresql&label=&message=postgresql&color=36465D&logoColor=AAA&style=flat-square)
+![mongodb](https://img.shields.io/static/v1?logo=mongodb&label=&message=mongodb&color=36465D&logoColor=AAA&style=flat-square)
+![angular](https://img.shields.io/static/v1?logo=angular&label=&message=angular&color=36465D&logoColor=AAA&style=flat-square)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+---
 
-### 📌 Projeto em destaque
+### 📌 Em destaque
 
-**[spring-boot-resilient-api](https://github.com/caiquediasp/spring-boot-resilient-api)**: API REST com Java 21 e Spring Boot, autenticação JWT, rotação de refresh token com detecção de reuso, rate limiting, padrões de resiliência com Resilience4j e processamento assíncrono com RabbitMQ.
+<a href="https://github.com/caiquediasp/spring-boot-resilient-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caiquediasp&repo=spring-boot-resilient-api&theme=transparent&hide_border=true" />
+</a>
 
-### 📊 Estatísticas
-
-![Stats](https://github-readme-stats.vercel.app/api?username=caiquediasp&show_icons=true&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=caiquediasp&layout=compact&hide_border=true)
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=caiquediasp&show_icons=true&hide_border=true&hide=issues,contribs&theme=transparent" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiquediasp&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
+</p>
