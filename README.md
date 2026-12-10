@@ -8,8 +8,8 @@ Desenvolvo os sistemas de um conselho profissional, do backend à produção: os
 por profissionais e empresas, o sistema interno do atendimento e os microsserviços que os integram.
 
 Participo de todo o ciclo: modelagem, APIs, integrações com sistemas externos como pagamentos e Gov.br, deploy e
-monitoramento em produção. São centenas de entregas nos últimos meses e alguns serviços rodando de forma
-independente, cada um com seu próprio pipeline e observabilidade.
+monitoramento em produção. Isso inclui microsserviços, pipelines de testes e deploy, observabilidade, cache e
+mensageria.
 
 ### Stack
 
